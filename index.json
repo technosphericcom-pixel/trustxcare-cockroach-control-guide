@@ -1,0 +1,157 @@
+{
+  "repository": "trustxcare-cockroach-control-guide",
+  "title": "TrustXcare Cockroach Control Guide (India & Delhi NCR)",
+  "description": "Practical guides for modular kitchen cockroach control, drain/shaft exclusion, gel baiting vs aerosol sprays, and post-treatment cleaning care.",
+  "canonicalUrl": "https://trustxcare.in/services/cockroach-control",
+  "masterLibrary": "https://github.com/technosphericcom-pixel/trustxcare-pest-control-guides",
+  "publisher": {
+    "name": "TrustXcare",
+    "formerName": "Natural Resource Pest Control",
+    "url": "https://trustxcare.in",
+    "foundingYear": "2010",
+    "areaServed": [
+      "Delhi",
+      "Gurugram",
+      "Noida",
+      "Greater Noida",
+      "Ghaziabad",
+      "Faridabad"
+    ],
+    "email": "support@trustxcare.in"
+  },
+  "articleCount": 5,
+  "totalWords": 3416,
+  "infographicCount": 1,
+  "articles": [
+    {
+      "id": "art-03",
+      "order": 1,
+      "file": "articles/03-cockroach-control-indian-modular-kitchens.md",
+      "title": "Cockroach Control for Indian Modular Kitchens: Beyond Surface Sprays",
+      "slug": "cockroach-control-indian-modular-kitchens",
+      "target_keyword": "cockroach control for Indian kitchens",
+      "secondary_keywords": [
+        "modular kitchen cockroach prevention",
+        "German cockroach gel baiting",
+        "kitchen drain hygiene"
+      ],
+      "search_intent": "informational",
+      "canonical_url": "https://trustxcare.in/guides/how-to-prevent-cockroaches-in-modular-kitchens",
+      "excerpt": "Why aerosol sprays scatter German cockroaches deeper into modular cabinet hinges — and how sanitation, drain covers, and precision gel baiting break the cycle.",
+      "word_count": 803,
+      "faq_count": 4,
+      "infographic": "assets/infographics/ipm-priority-pyramid.svg",
+      "external_citations": [
+        {
+          "label": "CIB&RC Formulation Registry",
+          "url": "https://cibrc.gov.in/",
+          "purpose": "Public health gel-bait registration framework"
+        }
+      ]
+    },
+    {
+      "id": "art-29",
+      "order": 2,
+      "file": "articles/29-pest-control-apartments-high-rise-flats-india.md",
+      "title": "Pest Control Guide for High-Rise Apartments and Builder Floors in India",
+      "slug": "pest-control-apartments-high-rise-flats-india",
+      "target_keyword": "pest control for apartments India",
+      "secondary_keywords": [
+        "high rise flat pests",
+        "builder floor termite risk",
+        "plumbing shaft cockroaches"
+      ],
+      "search_intent": "informational",
+      "canonical_url": "https://trustxcare.in/services/general-pest-control",
+      "excerpt": "How vertical plumbing shafts, shared garbage chutes, and adjacent walls move pests between flats — and how apartment residents protect their units.",
+      "word_count": 507,
+      "faq_count": 4,
+      "infographic": null,
+      "external_citations": [
+        {
+          "label": "NCVBDC Vector Control",
+          "url": "https://ncvbdc.mohfw.gov.in/",
+          "purpose": "Residential mosquito source-reduction tips"
+        }
+      ]
+    },
+    {
+      "id": "art-38",
+      "order": 3,
+      "file": "articles/38-post-treatment-cleaning-what-not-to-do.md",
+      "title": "After Pest Control: What to Clean and What NOT to Clean Right Away",
+      "slug": "post-treatment-cleaning-what-not-to-do",
+      "target_keyword": "cleaning after pest control",
+      "secondary_keywords": [
+        "after cockroach gel treatment cleaning",
+        "post pest control tips",
+        "when to mop after pest control"
+      ],
+      "search_intent": "informational",
+      "canonical_url": "https://trustxcare.in/services/general-pest-control",
+      "excerpt": "Wiping away freshly applied gel baits or mopping treated skirting too early cuts treatment life in half. Here is the right post-service timeline.",
+      "word_count": 536,
+      "faq_count": 4,
+      "infographic": null,
+      "external_citations": [
+        {
+          "label": "CIB&RC Official Portal",
+          "url": "https://cibrc.gov.in/",
+          "purpose": "Following product label instructions accurately"
+        }
+      ]
+    },
+    {
+      "id": "art-05",
+      "order": 4,
+      "file": "articles/05-why-restaurants-need-fssai-pest-management.md",
+      "title": "Why Restaurants and Cloud Kitchens Need Structured Pest Management",
+      "slug": "why-restaurants-need-fssai-pest-management",
+      "target_keyword": "restaurant pest management India",
+      "secondary_keywords": [
+        "FSSAI Schedule 4 pest control",
+        "cloud kitchen hygiene log",
+        "commercial kitchen IPM"
+      ],
+      "search_intent": "commercial",
+      "canonical_url": "https://trustxcare.in/guides/commercial-fssai-pest-compliance",
+      "excerpt": "How eateries and cloud kitchens align daily housekeeping, vendor logbooks, and non-spray IPM practices with FSSAI Schedule 4 food-hygiene expectations.",
+      "word_count": 777,
+      "faq_count": 4,
+      "infographic": "assets/infographics/ipm-priority-pyramid.svg",
+      "external_citations": [
+        {
+          "label": "FSSAI Official Portal",
+          "url": "https://fssai.gov.in/",
+          "purpose": "Food Safety and Standards Schedule 4 hygiene framework"
+        }
+      ]
+    },
+    {
+      "id": "art-20",
+      "order": 5,
+      "file": "articles/20-diy-pest-prevention-vs-professional-treatment.md",
+      "title": "DIY Pest Prevention vs Professional Treatment: An Honest Decision Guide",
+      "slug": "diy-pest-prevention-vs-professional-treatment",
+      "target_keyword": "DIY vs professional pest control",
+      "secondary_keywords": [
+        "when to call pest control",
+        "home remedies for pests limits",
+        "cost of delaying termite treatment"
+      ],
+      "search_intent": "commercial",
+      "canonical_url": "https://trustxcare.in/blog/diy-pest-control-vs-professional-pest-control",
+      "excerpt": "Not every stray ant calls for a technician — yet delaying professional care on termites or bed bugs costs far more. Here is where each option makes sense.",
+      "word_count": 793,
+      "faq_count": 4,
+      "infographic": "assets/infographics/ipm-priority-pyramid.svg",
+      "external_citations": [
+        {
+          "label": "US EPA Pest Control Advice",
+          "url": "https://www.epa.gov/safepestcontrol",
+          "purpose": "Safe household prevention and hiring guidance"
+        }
+      ]
+    }
+  ]
+}

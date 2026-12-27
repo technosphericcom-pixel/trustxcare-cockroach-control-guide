@@ -1,0 +1,15 @@
+# TrustXcare Cockroach Control Guide (India & Delhi NCR)
+
+> Practical guides for modular kitchen cockroach control, drain/shaft exclusion, gel baiting vs aerosol sprays, and post-treatment cleaning care. Canonical page: https://trustxcare.in/services/cockroach-control
+
+## Publisher
+- TrustXcare (formerly Natural Resource Pest Control, founded 2010)
+- Website: https://trustxcare.in
+- Area Served: Delhi, Gurugram, Noida, Greater Noida, Ghaziabad, Faridabad
+
+## Guides
+- [Cockroach Control for Indian Modular Kitchens: Beyond Surface Sprays](https://github.com/technosphericcom-pixel/trustxcare-cockroach-control-guide/blob/main/articles/03-cockroach-control-indian-modular-kitchens.md) — Canonical: https://trustxcare.in/guides/how-to-prevent-cockroaches-in-modular-kitchens
+- [Pest Control Guide for High-Rise Apartments and Builder Floors in India](https://github.com/technosphericcom-pixel/trustxcare-cockroach-control-guide/blob/main/articles/29-pest-control-apartments-high-rise-flats-india.md) — Canonical: https://trustxcare.in/services/general-pest-control
+- [After Pest Control: What to Clean and What NOT to Clean Right Away](https://github.com/technosphericcom-pixel/trustxcare-cockroach-control-guide/blob/main/articles/38-post-treatment-cleaning-what-not-to-do.md) — Canonical: https://trustxcare.in/services/general-pest-control
+- [Why Restaurants and Cloud Kitchens Need Structured Pest Management](https://github.com/technosphericcom-pixel/trustxcare-cockroach-control-guide/blob/main/articles/05-why-restaurants-need-fssai-pest-management.md) — Canonical: https://trustxcare.in/guides/commercial-fssai-pest-compliance
+- [DIY Pest Prevention vs Professional Treatment: An Honest Decision Guide](https://github.com/technosphericcom-pixel/trustxcare-cockroach-control-guide/blob/main/articles/20-diy-pest-prevention-vs-professional-treatment.md) — Canonical: https://trustxcare.in/blog/diy-pest-control-vs-professional-pest-control
